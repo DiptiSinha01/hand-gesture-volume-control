@@ -6,6 +6,11 @@ This project uses computer vision and hand tracking to map the distance between 
 Built using Python, OpenCV, MediaPipe, and Pycaw (Windows).
 
 ---
+## 🎥 Demo
+
+https://github.com/user-attachments/assets/4758fe23-e461-4185-ad2e-58b2f74a2b4a
+
+---
 
 ## 🚀 Features
 
